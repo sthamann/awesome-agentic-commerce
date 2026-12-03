@@ -177,6 +177,7 @@ Samples, validators and conformance tests published by the protocol projects the
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers) - Reference servers that show how tools and data are exposed through MCP.
 - [A2A samples](https://github.com/a2aproject/a2a-samples) - Sample agents and clients for the Agent2Agent protocol.
 - [A2A CLI](https://github.com/a2aproject/a2a-cli) - Official command line client for testing A2A-compatible agents.
+- [Radar Cripto Omega x402 Suite](https://tryponcho.com/m/x402.omegascriptsvip.com) ([GitHub](https://github.com/ommega666-lgtm/omega-x402-suite) | [x402scan](https://www.x402scan.com/recipient/0x1f4EE77D40AF1bb7b2B88AEBB34dE41048623E59/resources)) — 8 live x402 v2 pay-per-call endpoints on Base Mainnet (USDC): anti-rug token scanner, domain phishing audit, Base wallet check, headless Chromium Markdown scraper, code security scanner, OCR, and GPU Whisper transcription (`$0.02`–`$0.25` USDC).
 
 ## Payments for agents
 
