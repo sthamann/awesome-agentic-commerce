@@ -168,6 +168,7 @@ Official and maintained community SDKs, as listed in each protocol profile.
 Samples, validators and conformance tests published by the protocol projects themselves.
 
 - [UCP samples](https://github.com/Universal-Commerce-Protocol/samples) - Official sample implementations for the Universal Commerce Protocol.
+- [robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Which shopping agents and AI training crawlers a store's robots.txt lets in. Free, no signup.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Test suite to check a UCP implementation against the specification.
 - [UCP schema validator](https://github.com/Universal-Commerce-Protocol/ucp-schema) - Validates UCP documents against the published schemas.
 - [AP2](https://github.com/google-agentic-commerce/AP2) - Agent Payments Protocol specification, reference code and samples for mandates.
@@ -245,6 +246,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 - [McKinsey · Who wins when AI does the shopping?](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce) - New evidence on how agents shift purchasing.
 - [G2 · Merchant readiness for agentic commerce](https://research-hub.g2.com/merchant-readiness-for-agentic-commerce) - Can merchants identify agent orders? [Analysis](https://www.agentic-commerce.sh/en/news/g2-studie-agentenbestellungen-erkennen/)
 - [i22 · Agentic commerce readiness study](https://i22.ai/agentic-commerce-readiness-studie) - How far an AI agent gets in 48 German online shops. [Analysis](https://www.agentic-commerce.sh/en/news/i22-studie-agentic-commerce-deutschland/)
+- [Tallygator · AI Agent Readiness Index](https://tallygator.com/research/agent-readiness-index) - How far an AI shopping agent gets in 4,059 online stores (Nov 2026), by platform. Data as CSV.
 - [Forter · AI agent order data](https://www.forter.com/blog/ai-agent-order-data/) - What early agent orders show about checkout and fraud. [Analysis](https://www.agentic-commerce.sh/en/news/forter-orders/)
 - [DHL eCommerce · AI price comparison survey](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html) - Nearly nine in ten shoppers use or plan to use AI to find the best price. [Analysis](https://www.agentic-commerce.sh/en/news/black-friday-2026-ki-preisvergleich/)
 - [Gartner · CMOs and brand information in AI](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) - How marketing teams monitor what AI says about their brand. [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ki-markeninformationen/)
