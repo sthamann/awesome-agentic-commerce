@@ -213,6 +213,7 @@ Consumer and business agents that search, compare and buy. Each entry links the 
 - [Klarna AI assistant](https://investors.klarna.com/News--Events/news/news-details/2026/From-returns-to-restaurant-bookings-Klarnas-AI-assistant-finds-the-best-product--price-buys-it-for-you-and-you-dont-pay-until-it-arrives-2026-AsJ__j3bx3/default.aspx) - An assistant that finds, buys and pays in WhatsApp and iMessage. [Analysis](https://www.agentic-commerce.sh/en/news/klarna-ki-assistent-whatsapp-imessage/)
 - [mate](https://www.einnews.com/pr_news/955148658/mate-launches-text-based-ai-shopping-agent-ahead-of-black-friday) - A shopping agent inside the messaging thread. [Analysis](https://www.agentic-commerce.sh/en/news/mate-shopping-agent-chat/)
 - [Squaremates](https://squareup.com/us/en/press/introducing-squaremates) - Square's agent for work across a seller's business. [Analysis](https://www.agentic-commerce.sh/en/news/square-squaremates-haendler-agent/)
+- [opencommerce](https://agentcard.com/blog/ai-agent-buy-from-any-online-store) - Agentcard's shopping tool for your own assistant over MCP: the best price across online stores, and a passkey approval on every purchase.
 
 ## Open source experiments
 
