@@ -256,6 +256,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [Agentic Commerce Readiness Scanner](https://scanner.agentic-commerce.org/) - 32 public checks in 8 categories: what agents can read on a shop's website.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
+- [MadeBuyable readiness audit](https://madebuyable.com/) - Free audit of a store's product data, policy pages and agent-checkout (UCP/ACP) signals for AI shopping agents.
 
 ## Standards bodies and communities
 
