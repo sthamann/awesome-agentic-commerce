@@ -41,6 +41,7 @@ Every protocol entry links to its specification, repository, licence and release
 | --- | --- | --- | --- | --- | --- |
 | **ACP** · Agentic Commerce Protocol | Beta · Snapshot 2026-04-17 | [Spec](https://www.agenticcommerce.dev/docs) | [Repo](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) | Apache-2.0 for the official repository; check community libraries separately. | [Profile](https://www.agentic-commerce.sh/en/protocols/acp/) |
 | **UCP** · Universal Commerce Protocol | Released · v2026-08-25 | [Spec](https://ucp.dev/specification/overview/) | [Repo](https://github.com/Universal-Commerce-Protocol/ucp) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/ucp/) |
+| **OpenSMM** · Open SMM Protocol | Draft v0 · reference gateway 0.1.8 | [Spec](https://github.com/opensmm-protocol/mcp-server/tree/main/spec/v0) | [Repo](https://github.com/opensmm-protocol/mcp-server) | MIT | [Site](https://opensmm.dev) |
 
 ### Mandates, identity & customer access
 
