@@ -51,6 +51,7 @@ Every protocol entry links to its specification, repository, licence and release
 | **Verifiable Intent** · Verifiable Intent | Draft v0.1 · Reference SDK alpha | [Spec](https://verifiableintent.dev/) | [Repo](https://github.com/agent-intent/verifiable-intent) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/verifiable-intent/) |
 | **Poppy** · Personal Agent Protocol | Published draft 0.1 · Draft 0.2 in progress | [Spec](https://personalagentprotocol.org/docs/spec) | [Repo](https://github.com/personal-agent-protocol/personal-agent-protocol) | Apache-2.0 for the specification and documentation; trademarks, logos and design are excluded. Datalayer community SDKs: BSD-3-Clause. | [Profile](https://www.agentic-commerce.sh/en/protocols/poppy/) |
 | **PACT** · Personal Agent Consent & Trust | Early project · A2A extension | [Spec](https://openpactprotocol.org/) | [Repo](https://github.com/openpactprotocol/openpactprotocol) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/pact/) |
+| **VRP** · Vacation Rental Protocol (Rouiada Abbas) | v0.1 · well-known URI provisionally registered with IANA | [Spec](https://vacationrentalprotocol.com) | [Repo](https://github.com/vacationrentalprotocol/vrp-spec) | CC0-1.0 | — |
 
 ### Machine payments
 
