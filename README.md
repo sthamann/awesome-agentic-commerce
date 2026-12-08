@@ -192,6 +192,7 @@ Developer resources from networks and payment providers for purchases that an ag
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/) - Pay-per-call AI security, DePIN GPU arbitrage & post-quantum attestation endpoints on Base mainnet via x402 v2 (Coinbase CDP facilitator), ERC-8004 (#1234477), and Olas Mech #789. ([x402scan](https://www.x402scan.com/server/91dee9b5-664f-447c-9ce6-051eea8c9daa) | [Poncho](https://tryponcho.com/m/ori-sovereign-portal.chanathep-b.workers.dev) | [GitHub](https://github.com/chanathepb-netizen/ori-sovereign-portal))
 
 ## Agent identity and verification
 
