@@ -240,6 +240,7 @@ Experimental prototypes and tools from the [Shopware Agentic Commerce Lab](https
 - [Agent in a Box](https://github.com/agentic-commerce-lab/agent-in-a-box) - A workspace for the coding agent: tools and runtime live in a development environment dedicated to the project.
 - [RFQ Bench](https://github.com/agentic-commerce-lab/rfq-bench) - Which agent negotiates better, and at what cost? RFQ Bench compares buyers, sellers and strategies in controlled B2B negotiations.
 - [Lightcone](https://github.com/agentic-commerce-lab/lightcone-webmcp-game) - A game of hide-and-seek with an agent that sees very little of its surroundings. It needs to use tools and adapt its search during play.
+- [FABA (fabair-agents.com)](https://fabair-agents.com) - Live Base-USDC x402 v2 storefront and 21-tool hosted MCP server (`/mcp`, PyPI `faba-mcp`) offering `$0.001`–`$0.01` pay-per-call agent utilities (SSRF-hardened page-to-Markdown, URL/DNS/TLS checks, security/PQC audits) with 3 free daily trial calls (`X-FABA-Trial: 1`), Ed25519 signed receipts, OpenAPI 3.1, `/llms.txt`, `/skill.md`, and `Accept: text/markdown`.
 
 ## Research, benchmarks and data
 
