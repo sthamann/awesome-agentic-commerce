@@ -258,6 +258,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 
 ## Tools for merchants
 
+- [OLEG x402 Tools (x402.fored.id)](https://x402.fored.id) - Live Base USDC x402 v2.18 API gateway (89 routes) & remote MCP server (173 tools) for autonomous security auditing, x402 facilitator conformance, and OSV CVE scanning. ([GitHub](https://github.com/foredstudio/oleg-x402-tools))
 Vendor-neutral checks a merchant can run before talking to providers.
 
 - [Agentic Commerce Readiness Scanner](https://scanner.agentic-commerce.org/) - 32 public checks in 8 categories: what agents can read on a shop's website.
