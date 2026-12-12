@@ -202,6 +202,7 @@ How a merchant recognises a legitimate shopping agent. Background in the [Web Bo
 - [Cloudflare signed agents](https://developers.cloudflare.com/bots/concepts/bot/signed-agents/) - How signed agents are verified at the network edge.
 - [Cloudflare · Securing agentic commerce](https://blog.cloudflare.com/secure-agentic-commerce) - Agent verification together with Visa and Mastercard.
 - [Merchant Verification File (MVF)](https://github.com/fidemcheck/mvf-spec) - Draft from Fidem: a signed file at /.well-known/ names the registered company behind a shop domain, so an agent can check the merchant before paying.
+- [x402Pilot / Veto402](https://github.com/CoachyBit/apix402data-mcp) - Pre-payment trust oracle and firewall for x402 endpoints: verifies live HTTP 402 handshakes, payout-wallet stability, and indirect prompt-injection payloads with Ed25519-signed attestations via /.well-known/x402pilot-jwks.json before an agent signs.
 
 ## Shopping agents and assistants
 
