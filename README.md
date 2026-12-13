@@ -194,6 +194,7 @@ Developer resources from networks and payment providers for purchases that an ag
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [Caelara Shield MCP](https://github.com/caelara-labs/shield-mcp) - MIT-licensed MCP server that checks an agent's spend against limits and a merchant allow-list before payment, screens prompts and model output, and returns receipts verifiable offline with Ed25519.
 
 ## Agent identity and verification
 
