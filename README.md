@@ -261,6 +261,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 ## Tools for merchants
 
 Vendor-neutral checks a merchant can run before talking to providers.
+- [x402 conformance check](https://github.com/oleenwang/x402-conformance) - Check an x402 v2 endpoint against the specification before you sell on it: 14 conformance checks on the 402 challenge (EIP-712 signing domain per accept, atomic-unit pricing, CAIP-2 network ids, header/body agreement). GitHub Action or zero-dependency CLI, emits SARIF 2.1.0 for Code Scanning. ([GitHub](https://github.com/oleenwang/x402-conformance))
 
 - [Agentic Commerce Readiness Scanner](https://scanner.agentic-commerce.org/) - 32 public checks in 8 categories: what agents can read on a shop's website.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
