@@ -266,6 +266,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [BaseGuard402 · x402 & KYB verifier for agent endpoints](https://github.com/mirkoleesch-ai/baseguard402-mcp) - Open-source MCP server and live verifier checking public x402 payment headers, OpenAPI/discovery schemas, TLS/RDAP domain trust, and EU-VAT (VIES) merchant IDs before an agent pays.
 
 ## Standards bodies and communities
 
