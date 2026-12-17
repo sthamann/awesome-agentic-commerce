@@ -195,6 +195,8 @@ Developer resources from networks and payment providers for purchases that an ag
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
 
+- [RadarBG Agent Tools](https://radarbg.com/x402) - 1,100+ deterministic pay-per-call data APIs for AI agents settled in USDC on Base, Arbitrum, Polygon, Avalanche and Solana via x402 v2, no API key required ($0.001-$0.095/call, charged only on valid results): EU VAT/KYB/sanctions, 45-country landed cost, Solana RugCheck + DexScreener token safety, crypto Fear & Greed + perp funding, website/B2B contact enrichment, openFDA recalls, Polymarket/Kalshi, and bulk batch desks. Also exposes a hosted remote MCP server with 1,105 tools (`https://radarbg.com/mcp/x402`), a free 100-call trial key, $5/$19 prepaid passes and a public live paid-usage feed. ([Discovery](https://radarbg.com/.well-known/x402) | [OpenAPI](https://radarbg.com/openapi.json) | [MCP](https://radarbg.com/mcp/x402) | [Live paid feed](https://radarbg.com/static/reports/x402-live-board/index.html))
+
 ## Agent identity and verification
 
 How a merchant recognises a legitimate shopping agent. Background in the [Web Bot Auth guide](https://www.agentic-commerce.sh/en/guides/tell-shopping-agents-from-bots/).
