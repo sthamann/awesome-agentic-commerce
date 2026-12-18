@@ -204,7 +204,7 @@ How a merchant recognises a legitimate shopping agent. Background in the [Web Bo
 - [Cloudflare signed agents](https://developers.cloudflare.com/bots/concepts/bot/signed-agents/) - How signed agents are verified at the network edge.
 - [Cloudflare · Securing agentic commerce](https://blog.cloudflare.com/secure-agentic-commerce) - Agent verification together with Visa and Mastercard.
 - [Merchant Verification File (MVF)](https://github.com/fidemcheck/mvf-spec) - Draft from Fidem: a signed file at /.well-known/ names the registered company behind a shop domain, so an agent can check the merchant before paying.
-
+- [Valid8](https://quicksilveralgo.com/valid8) - Live health and trust check for ERC-8004 AI agents on Base before an agent pays, hires, or delegates. Remote MCP: https://quicksilveralgo.com/mcp
 ## Shopping agents and assistants
 
 Consumer and business agents that search, compare and buy. Each entry links the announcement and an analysis for merchants.
