@@ -194,6 +194,7 @@ Developer resources from networks and payment providers for purchases that an ag
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/ftl) - Open-source x402 v2 payment gateway and multi-chain JSON-RPC router (Solana, 13 EVM chains, Zcash) with $0.0001 USDC pay-per-call settlement on Solana and Base, live Streamable HTTP MCP servers (`https://holosol.xyz/mcp`), 78 live x402 APIs (`https://ftl.holosol.xyz`), and MIT-licensed agent adapters ([holosol-adapters](https://github.com/staccDOTsol/holosol-adapters)).
 
 ## Agent identity and verification
 
