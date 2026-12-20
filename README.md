@@ -194,6 +194,12 @@ Developer resources from networks and payment providers for purchases that an ag
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [Extra TxKit](https://extra-txkit.gangkor1991.workers.dev/mcp) - Pay-per-call x402 v2 (Base & Solana) and MCP server for EVM/Base/Solana transaction building and calldata tooling.
+- [Extra Inbox Guard](https://extra-inbox-guard.gangkor1991.workers.dev/mcp) - Pay-per-call x402 v2 and MCP prompt-injection firewall and sanitizer for AI agents.
+- [Extra Enterprise Intel](https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev/mcp) - Pay-per-call x402 v2 and MCP server for KYB LEI, TPRM vendor trust, OSS due diligence, and sanctions screening.
+- [Extra Market Pulse](https://extra-market-pulse.extra-toolforge-4fba.workers.dev/mcp) - Pay-per-call x402 v2 and MCP server for Hyperliquid perps, Deribit options IV, OSV CVE, and gas feeds.
+- [Extra Chain Intel](https://extra-chain-intel.extra-toolforge-4fba.workers.dev/mcp) - Pay-per-call x402 v2 and MCP server for crypto KYT, DeFi yields, and SEC EDGAR data.
+- [Extra World Pulse](https://extra-world-pulse.extra-toolforge-4fba.workers.dev/mcp) - Pay-per-call x402 v2 and MCP server for FX rates, public holidays, country/IP intelligence, and global crypto metrics.
 
 ## Agent identity and verification
 
