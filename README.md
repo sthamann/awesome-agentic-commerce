@@ -268,6 +268,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [Firecrawl](https://firecrawl.dev) - Search, Scrape, Parse, Interact, and Monitor returning clean Markdown or structured data from product pages and storefronts, paired with retail pricing and catalog data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/retail) via API, CLI, or MCP (`https://mcp.firecrawl.dev/v2/mcp`).
 
 ## Standards bodies and communities
 
