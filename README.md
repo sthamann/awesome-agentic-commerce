@@ -116,6 +116,7 @@ Official and maintained community SDKs, as listed in each protocol profile.
 
 - [x402 reference implementations](https://github.com/x402-foundation/x402) - TypeScript, Python, Go · `@x402/core; x402; github.com/x402-foundation/x402/go/v2` · official
 - [x402 Java](https://github.com/x402-foundation/x402/tree/main/java) - Java · `org.x402:x402:1.0.0-SNAPSHOT` · official
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - Python · `nyxsynth-mcp`
 
 **MPP**
 
