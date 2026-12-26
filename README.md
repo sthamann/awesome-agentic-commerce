@@ -206,6 +206,7 @@ How a merchant recognises a legitimate shopping agent. Background in the [Web Bo
 - [Cloudflare signed agents](https://developers.cloudflare.com/bots/concepts/bot/signed-agents/) - How signed agents are verified at the network edge.
 - [Cloudflare · Securing agentic commerce](https://blog.cloudflare.com/secure-agentic-commerce) - Agent verification together with Visa and Mastercard.
 - [Merchant Verification File (MVF)](https://github.com/fidemcheck/mvf-spec) - Draft from Fidem: a signed file at /.well-known/ names the registered company behind a shop domain, so an agent can check the merchant before paying.
+- [x402 payout proof](https://github.com/x402-foundation/x402/pull/4524) - Proposed extension to the x402 spec, under review: a seller names its payout wallet in a DNS TXT record on its own domain, so an agent can check the payTo address in a 402 response before paying.
 
 ## Shopping agents and assistants
 
@@ -259,6 +260,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 - [DHL eCommerce · AI price comparison survey](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html) - Nearly nine in ten shoppers use or plan to use AI to find the best price. [Analysis](https://www.agentic-commerce.sh/en/news/black-friday-2026-ai-price-comparison/)
 - [Gartner · CMOs and brand information in AI](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) - How marketing teams monitor what AI says about their brand. [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ai-brand-information/)
 - [Finray · AgentRadar](https://finray.tech/agent-radar/) - Map of payment and finance MCP servers by category, with dated weekly npm and PyPI downloads and public source data.
+- [Settle Watch](https://settlewatch.com/) - Daily board of 60,000+ paid x402, MPP and L402 listings: availability, quoted against listed prices, payout-wallet changes and on-chain payments per seller, with public JSON data and [source code](https://github.com/benmcalillycreative/x402-trust-board).
 
 ## Tools for merchants
 
