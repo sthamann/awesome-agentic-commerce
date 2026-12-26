@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-21**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-22**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-21**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-26**.
 
 ## Contents
 
@@ -172,7 +172,7 @@ Official and maintained community SDKs, as listed in each protocol profile.
 
 ## Reference implementations and test suites
 
-Samples, validators and conformance tests published by the protocol projects themselves.
+Samples, validators and conformance tests published by the protocol projects themselves. Independent test suites are marked as such.
 
 - [UCP samples](https://github.com/Universal-Commerce-Protocol/samples) - Official sample implementations for the Universal Commerce Protocol.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Test suite to check a UCP implementation against the specification.
@@ -180,6 +180,7 @@ Samples, validators and conformance tests published by the protocol projects the
 - [AP2](https://github.com/google-agentic-commerce/AP2) - Agent Payments Protocol specification, reference code and samples for mandates.
 - [A2A x402 extension](https://github.com/google-agentic-commerce/a2a-x402) - Adds x402 crypto payments to agent-to-agent conversations.
 - [x402](https://github.com/x402-foundation/x402) - HTTP-native payments: specification and reference packages from the x402 Foundation.
+- [x402 Conformance (independent)](https://github.com/atsp-protocol/x402-conformance) - Open source test suite by Optitransfer for x402 servers, clients and facilitators, including payments that fail, time out or arrive twice. Not published by the x402 Foundation.
 - [Visa Trusted Agent Protocol sample](https://github.com/visa/trusted-agent-protocol) - Sample merchant and agent flow for signed, identifiable shopping agents.
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers) - Reference servers that show how tools and data are exposed through MCP.
 - [A2A samples](https://github.com/a2aproject/a2a-samples) - Sample agents and clients for the Agent2Agent protocol.
@@ -189,13 +190,15 @@ Samples, validators and conformance tests published by the protocol projects the
 
 Developer resources from networks and payment providers for purchases that an agent initiates. A comparison is in the [payment providers guide](https://www.agentic-commerce.sh/en/guides/payment-providers-for-agent-purchases/).
 
-- [Visa Intelligent Commerce](https://developer.visa.com/capabilities/visa-intelligent-commerce) - Visa's developer programme for agent-initiated card payments. [Analysis](https://www.agentic-commerce.sh/en/news/visa-agentic-ready-program/)
+- [Visa Intelligent Commerce](https://developer.visa.com/docs/visa-intelligent-commerce) - Visa's developer programme for agent-initiated card payments. [Analysis](https://www.agentic-commerce.sh/en/news/visa-agentic-ready-program/)
 - [Mastercard Agent Pay with Ant International](https://www.ant-intl.com/en/news/detail/mastercard-and-ant-international-advance-trusted-agentic-commerce-in-asia-pacific/) - Agent payments tested with Antom in Asia Pacific. [Analysis](https://www.agentic-commerce.sh/en/news/mastercard-antom-agent-pay-singapore/)
 - [Stripe agentic commerce docs](https://docs.stripe.com/agentic-commerce) - Stripe's documentation for selling through AI agents.
+- [Stripe referral fees for agents](https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees) - Private preview: whoever issues a shared payment token can set a fee of up to 50% per sale, paid by the seller or its platform. [Analysis](https://www.agentic-commerce.sh/en/news/stripe-shared-payment-tokens-agent-referral-fees/)
 - [Adyen agentic commerce docs](https://docs.adyen.com/online-payments/agentic-commerce) - Adyen's documentation for payments initiated by AI agents. [Analysis](https://www.agentic-commerce.sh/en/news/adyen-agentic-klarna-checkout/)
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [AWS AgentCore payments](https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/) - Checkout for a merchant's own shopping agent through Stripe, PayPal or Amazon Pay. The buyer approves items and total. [Analysis](https://www.agentic-commerce.sh/en/news/aws-agentcore-payments-merchant-agent-checkout/)
 
 ## Agent identity and verification
 
@@ -203,8 +206,9 @@ How a merchant recognises a legitimate shopping agent. Background in the [Web Bo
 
 - [IETF Web Bot Auth working group](https://datatracker.ietf.org/wg/webbotauth/about/) - Standardises how bots and agents authenticate to websites.
 - [RFC 9421 · HTTP Message Signatures](https://www.rfc-editor.org/rfc/rfc9421) - The signature mechanism that Web Bot Auth builds on.
-- [Cloudflare signed agents](https://developers.cloudflare.com/bots/concepts/bot/signed-agents/) - How signed agents are verified at the network edge.
+- [Cloudflare verified bots and agents](https://developers.cloudflare.com/bots/concepts/bot/verified-bots/) - How Cloudflare verifies bots and agents at the network edge. Signed agents have been part of this category since July 2026.
 - [Cloudflare · Securing agentic commerce](https://blog.cloudflare.com/secure-agentic-commerce) - Agent verification together with Visa and Mastercard.
+- [OpenAI · Cloud browser access](https://developers.openai.com/commerce/agent-access) - How a site recognises ChatGPT's cloud browser by its request signatures and lets it through bot protection. [Analysis](https://www.agentic-commerce.sh/en/news/openai-chatgpt-agent-access-bot-blocking-allowlist/)
 - [Merchant Verification File (MVF)](https://github.com/fidemcheck/mvf-spec) - Draft from Fidem: a signed file at /.well-known/ names the registered company behind a shop domain, so an agent can check the merchant before paying.
 
 ## Shopping agents and assistants
@@ -213,11 +217,16 @@ Consumer and business agents that search, compare and buy. Each entry links the 
 
 - [ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) - OpenAI connects the conversation to payment and checkout. [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-wallet-agent-payments/)
 - [ChatGPT Business Hub](https://openai.com/index/introducing-businesses-chatgpt/) - Business agents inside ChatGPT. [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-business-agents-outside-us/)
+- [OpenAI dots](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) - Personal agents with their own cloud browser, in ChatGPT Plus and in Europe since December 2026. Wallet payments are limited to the US. [Analysis](https://www.agentic-commerce.sh/en/news/openai-dots-chatgpt-plus-europe/)
 - [Gemini Tasks with Google Pay](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/) - Gemini can complete purchases with Google Pay in the US. [Analysis](https://www.agentic-commerce.sh/en/news/gemini-tasks-google-pay-shopping/)
+- [Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) - In the US it watches a product for a deal and checks out with Google Pay once the shopper confirms. [Analysis](https://www.agentic-commerce.sh/en/news/google-gemini-agent-google-pay-checkout-ucp/)
 - [Google Wallet in AI Mode](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) - Spending context from Google Wallet in AI Mode in Search. [Analysis](https://www.agentic-commerce.sh/en/news/google-wallet-personal-intelligence/)
 - [Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop) - Shopping by text message with Alexa. [Analysis](https://www.agentic-commerce.sh/en/news/alexa-text/)
-- [Meta Muse](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/) - Meta's assistant from meal planning to grocery checkout. [Analysis](https://www.agentic-commerce.sh/en/news/meta-muse-loblaw-grocery-shopping/)
+- [Meta Muse](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) - Meta's personal agent, in the EU since December 7 and in India since December 15, 2026. It asks for approval before a purchase. [Analysis](https://www.agentic-commerce.sh/en/news/meta-muse-india-launch-shop-by-razorpay/)
 - [Poppy by Sierra](https://sierra.ai/uk/blog/releasing-poppy) - Personal agents that work with businesses through the Personal Agent Protocol. [Analysis](https://www.agentic-commerce.sh/en/news/poppy-personal-agent-protocol-1-0/)
+- [Instinct with Alexa for Shopping](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) - The AI assistant Instinct shows Amazon recommendations in iMessage and RCS in the US. The checkout stays at Amazon. [Analysis](https://www.agentic-commerce.sh/en/news/amazon-instinct-alexa-for-shopping-ai-assistant/)
+- [Twin](https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe) - French AI assistant on WhatsApp. Checkout.com issues a single-use credential for each approved purchase. [Analysis](https://www.agentic-commerce.sh/en/news/checkout-com-twin-whatsapp-ai-shopping-assistant-payments/)
+- [Naver Bird](https://www.navercorp.com/media/pressReleasesDetail?seq=10035002) - Compares prices, shops and books across Naver's services in South Korea. Payment needs the user's approval. [Analysis](https://www.agentic-commerce.sh/en/news/naver-bird-ai-agent-shopping-korea/)
 - [Klarna AI assistant](https://investors.klarna.com/News--Events/news/news-details/2026/From-returns-to-restaurant-bookings-Klarnas-AI-assistant-finds-the-best-product--price-buys-it-for-you-and-you-dont-pay-until-it-arrives-2026-AsJ__j3bx3/default.aspx) - An assistant that finds, buys and pays in WhatsApp and iMessage. [Analysis](https://www.agentic-commerce.sh/en/news/klarna-ai-assistant-whatsapp-imessage/)
 - [mate](https://www.einnews.com/pr_news/955148658/mate-launches-text-based-ai-shopping-agent-ahead-of-black-friday) - A shopping agent inside the messaging thread. [Analysis](https://www.agentic-commerce.sh/en/news/mate-shopping-agent-chat/)
 - [Squaremates](https://squareup.com/us/en/press/introducing-squaremates) - Square's agent for work across a seller's business. [Analysis](https://www.agentic-commerce.sh/en/news/square-squaremates-seller-agent/)
@@ -247,11 +256,19 @@ Experimental prototypes and tools from the [Shopware Agentic Commerce Lab](https
 
 ## Research, benchmarks and data
 
-Studies and measurements with a public source. More figures with dates in [agentic commerce statistics](https://www.agentic-commerce.sh/en/guides/agentic-commerce-statistics/).
+A selection of studies and measurements with a public source. The [study directory](https://www.agentic-commerce.sh/en/studies/) lists more of them with method and charts, and [agentic commerce statistics](https://www.agentic-commerce.sh/en/guides/agentic-commerce-statistics/) has dated figures.
 
 - [AI Bestseller List](https://www.agentic-commerce.sh/en/ai-bestseller-list/) - Which retailers ChatGPT, Gemini, Google AI Mode and Perplexity name for 500 purchase questions in Germany and the US, by industry. Repeated monthly.
 - [Visa AI shopping benchmark](https://visa.gcs-web.com/news-releases/news-release-details/visa-releases-first-its-kind-industry-benchmark-ai-shopping) - 22 models tested across 15 shopping scenarios. [Analysis](https://www.agentic-commerce.sh/en/news/visa-benchmark/)
 - [a16z · Welcome to the B2A economy](https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/) - How shopping agents choose what to buy and where. [Analysis](https://www.agentic-commerce.sh/en/news/a16z-test-shopping-agents-choose-sellers/)
+- [MARK · AI models and shopping agents compared](https://marksuite.ai/insights/ai-recommends-your-brand-can-it-sell-your-products) - The same shopping questions to three AI models and two agents, daily over Black Friday 2026: they pick different retailers. [Analysis](https://www.agentic-commerce.sh/en/news/mark-study-ai-models-shopping-agents-pick-different-retailers/)
+- [What Is Your AI Agent Buying?](https://arxiv.org/abs/2508.02630) - Paper that tests how position, price, ratings and labels change what an AI agent buys.
+- [Magentic Marketplace](https://arxiv.org/abs/2510.25779) - Open source environment from Microsoft Research for studying markets in which buyer and seller agents trade.
+- [Microsoft Clarity · Agent sessions over Black Friday](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday) - Agent traffic in 979 commerce projects: about 1 in 500 sessions included a purchase. [Analysis](https://www.agentic-commerce.sh/en/news/microsoft-clarity-ai-agent-sessions-purchase-rates/)
+- [Cloudflare Radar · Personal agents over Black Friday](https://radar.cloudflare.com/bfcm/2026) - How often personal agents browse shops and how rarely they reach cart or payment. [Analysis](https://www.agentic-commerce.sh/en/news/cloudflare-radar-ai-shopping-agents-black-friday/)
+- [BrightEdge · Amazon and Walmart in AI search](https://www.brightedge.com/resources/research-reports/amazon-walmart-ai-search) - Which retailers ChatGPT and Google AI Overviews cite, Cyber Monday week 2025 against 2026. [Analysis](https://www.agentic-commerce.sh/en/news/brightedge-amazon-chatgpt-citations-walmart/)
+- [The Payments Association · State of Agentic Commerce 2026](https://paymentsintelligence.foleon.com/payments-intelligence/state-of-agentic-commerce-report-2026/) - UK trade body on delegated purchases and liability, with a survey of 100 decision-makers at UK online retailers. [Analysis](https://www.agentic-commerce.sh/en/news/payments-association-state-of-agentic-commerce-2026-report/)
+- [Bundeskartellamt · Agentic AI and competition](https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_07_2026_KI-Agentenpapier.html) - Working paper by Germany's competition authority on shopping agents, self-preferencing and blocked agents. In German. [Analysis](https://www.agentic-commerce.sh/en/news/bundeskartellamt-ai-agents-competition-working-paper/)
 - [McKinsey · Who wins when AI does the shopping?](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce) - New evidence on how agents shift purchasing.
 - [G2 · Merchant readiness for agentic commerce](https://research-hub.g2.com/merchant-readiness-for-agentic-commerce) - Can merchants identify agent orders? [Analysis](https://www.agentic-commerce.sh/en/news/g2-study-identify-ai-agent-orders/)
 - [i22 · Agentic commerce readiness study](https://i22.ai/agentic-commerce-readiness-studie) - How far an AI agent gets in 48 German online shops. [Analysis](https://www.agentic-commerce.sh/en/news/i22-study-shopping-agents-german-shops/)
@@ -265,6 +282,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 Vendor-neutral checks a merchant can run before talking to providers.
 
 - [Agentic Commerce Readiness Scanner](https://scanner.agentic-commerce.org/) - 32 public checks in 8 categories: what agents can read on a shop's website.
+- [acr-scanner](https://github.com/aithos-ecommerce/acr-scanner) - Open source command line tool and GitHub Action by Aithos: 25 checks of a store's public pages against a published scoring grid. Aithos also sells services to merchants.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
@@ -274,6 +292,8 @@ Vendor-neutral checks a merchant can run before talking to providers.
 Where the open standards behind agentic commerce are developed.
 
 - [Agentic Commerce Alliance](https://www.agentic-commerce.org/) - Independent, non-profit alliance of merchants, platforms, payment providers and integrators.
+- [NRF Trusted Agentic Commerce Initiative](https://nrf.com/media-center/press-releases/nrf-launches-trusted-agentic-commerce-initiative-to-promote-responsible-innovation) - US retailers on liability, fraud, payments and security for shopping agents, with PwC. Announced in December 2026. [Analysis](https://www.agentic-commerce.sh/en/news/nrf-trusted-agentic-commerce-initiative-pwc-retailers/)
+- [Agentic Commerce Commons](https://agenticcommercecommons.org/) - Nonprofit for open standards between buyer and seller agents, in formation. First standards are announced for January 2027. [Analysis](https://www.agentic-commerce.sh/en/news/agentic-commerce-commons-buyer-seller-agents-standard/)
 - [Agentic AI Foundation](https://aaif.io/) - Linux Foundation home for open agent standards, including MCP.
 - [W3C Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/) - Incubates WebMCP, structured tools for agents in the browser.
 - [IETF Web Bot Auth](https://datatracker.ietf.org/wg/webbotauth/about/) - Working group for agent and bot authentication.
@@ -403,12 +423,15 @@ Announcements from the last weeks, each with the original source and a short ana
 - [Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-Systems/awesome-agentic-commerce) - x402 and crypto payment rails.
 - [xpaysh/awesome-agentic-commerce](https://github.com/xpaysh/awesome-agentic-commerce) - Protocols and platform plugins.
 - [bitrefill/awesome-agentic-payments](https://github.com/bitrefill/awesome-agentic-payments) - Agent payment protocols and rails.
-- [Upsonic/awesome-ucp](https://github.com/Upsonic/awesome-ucp) - UCP resources.
 - [yifeizhangcs/awesome-agentic-commerce](https://github.com/yifeizhangcs/awesome-agentic-commerce) - Research papers along the commerce pipeline.
 
 ## Contributing
 
-Suggestions are welcome as issues or pull requests. A protocol needs a public specification and a named publisher. An implementation needs public source code. Shop systems and e-commerce platforms are out of scope. Please link the primary source, not a summary of it. This README is generated from one data source, so an accepted suggestion is added to that source and appears here with the next update; the pull request or issue is then closed with a note. Suggestions are reviewed several times a week.
+Suggestions are welcome as issues or pull requests. A protocol needs a public specification and a named publisher. An implementation needs public source code. Please link the primary source, not a summary of it, and name the publisher.
+
+Out of scope are shop systems and e-commerce platforms, APIs and data sold per call through x402 or MCP, tools for trading crypto or securities, and general SEO, scraping or security tools. New projects are listed once someone other than the author uses them.
+
+This README is generated from one data source, so an accepted suggestion is added to that source and appears here with the next update; the pull request or issue is then closed with a note. Suggestions are reviewed several times a week.
 
 ## Licence
 
