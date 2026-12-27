@@ -286,6 +286,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [NeoUGC MCP](https://neougc.com/mcp) - Hosted Streamable HTTP MCP server (`com.neougc/mcp`) and MIT offline Python CLI toolkit (`neougc/agent-skills`) for e-commerce brands automating short-form UGC video ad scripting, SRT captions, 9:16 safe-zone checks, and multi-model rendering.
 
 ## Standards bodies and communities
 
