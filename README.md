@@ -440,3 +440,5 @@ This README is generated from one data source, so an accepted suggestion is adde
 ## Licence
 
 [CC0 1.0](LICENSE). Maintained by [Stefan Hamann](https://stefan-hamann.de/).
+
+- **[DataPro x402 v4.0](https://github.com/saloumas12345-beep/datapro-x402-mcp)** ![DataPro Verified x402](https://datapro-x402-api.fly.dev/api/badge/cert_240943b7c1.svg) — 34 pay-per-call AI, Base DeFi yield & contract risk audit, Chromium scraping, and x402 agent certification endpoints settled in native USDC on Base Mainnet (`eip155:8453`).
