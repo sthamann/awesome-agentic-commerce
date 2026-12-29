@@ -67,6 +67,7 @@ Every protocol entry links to its specification, repository, licence and release
 | **MPP** · Machine Payments Protocol | Active draft · HTTP Payment | [Spec](https://mpp.dev/) | [Repo](https://github.com/tempoxyz/mpp-specs) | Repository specifications: CC0 1.0; repository tooling: MIT OR Apache-2.0. IETF documents follow IETF Trust rules; SDKs use their respective package licences. | [Profile](https://www.agentic-commerce.sh/en/protocols/mpp/) |
 | **L402** · Lightning based API payments and authentication | Specification with published JavaScript SDKs | [Spec](https://github.com/lightninglabs/L402) | [Repo](https://github.com/lightninglabs/L402) | L402sdk: MIT OR Apache-2.0. Terms for the specification and other implementations are in their respective repositories. | [Profile](https://www.agentic-commerce.sh/en/protocols/l402/) |
 | **ATXP** · Agent Transaction Protocol | SDKs and integrations | [Spec](https://github.com/atxp-dev) | [Repo](https://github.com/atxp-dev/sdk) | MIT for SDK and integration packages; separate service terms apply to the hosted service. | [Profile](https://www.agentic-commerce.sh/en/protocols/atxp/) |
+| **ERC-8409** · Signed Service Payment Quotes | Draft · Ethereum ERC | [Spec](https://eips.ethereum.org/EIPS/eip-8409) | [Repo](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8409.md) | CC0-1.0 | – |
 
 ### Transport & tools
 
