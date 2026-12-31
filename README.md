@@ -286,6 +286,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - European multichannel commerce, <200ms WMS, and 0% GMV commission B2B wholesale platform with an official OAuth 2.1 Remote MCP server (`com.warerushai/warerushai`) spanning 30+ webshops, 165 Mirakl marketplaces, and 60+ EU parcel carriers.
 
 ## Standards bodies and communities
 
