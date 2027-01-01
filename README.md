@@ -204,6 +204,7 @@ Developer resources from networks and payment providers for purchases that an ag
 
 How a merchant recognises a legitimate shopping agent. Background in the [Web Bot Auth guide](https://www.agentic-commerce.sh/en/guides/tell-shopping-agents-from-bots/).
 
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) - Independent 0-100 trust scores (A+ to F) for 13,000+ x402 sellers and MCP tools, with an open-source `@stunlist/x402-trust` pre-payment middleware SDK, on-chain verified buyer outcomes, and CC BY 4.0 trust feeds.
 - [IETF Web Bot Auth working group](https://datatracker.ietf.org/wg/webbotauth/about/) - Standardises how bots and agents authenticate to websites.
 - [RFC 9421 · HTTP Message Signatures](https://www.rfc-editor.org/rfc/rfc9421) - The signature mechanism that Web Bot Auth builds on.
 - [Cloudflare verified bots and agents](https://developers.cloudflare.com/bots/concepts/bot/verified-bots/) - How Cloudflare verifies bots and agents at the network edge. Signed agents have been part of this category since July 2026.
