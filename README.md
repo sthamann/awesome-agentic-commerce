@@ -286,6 +286,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [AgentCart](https://github.com/emirflux/agentcart) - Open-source (MIT), zero-dependency Node.js 18+ CLI that probes store and SaaS pages for HTTP/WAF friction, JSON-LD, Accept: text/markdown, /llms.txt, /.well-known/ucp, and /.well-known/agent-card.json with reproducible JSONL traces.
 
 ## Standards bodies and communities
 
