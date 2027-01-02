@@ -199,6 +199,7 @@ Developer resources from networks and payment providers for purchases that an ag
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
 - [AWS AgentCore payments](https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/) - Checkout for a merchant's own shopping agent through Stripe, PayPal or Amazon Pay. The buyer approves items and total. [Analysis](https://www.agentic-commerce.sh/en/news/aws-agentcore-payments-merchant-agent-checkout/)
+- [XRPC](https://xrpc.sh) - Zero-KYC multi-chain blockchain RPC and 21-tool MCP server (`https://xrpc.sh/mcp`) with autonomous agent top-ups via Bitcoin Lightning (`L402`) and Base USDC (`x402`).
 
 ## Agent identity and verification
 
