@@ -210,6 +210,7 @@ How a merchant recognises a legitimate shopping agent. Background in the [Web Bo
 - [Cloudflare · Securing agentic commerce](https://blog.cloudflare.com/secure-agentic-commerce) - Agent verification together with Visa and Mastercard.
 - [OpenAI · Cloud browser access](https://developers.openai.com/commerce/agent-access) - How a site recognises ChatGPT's cloud browser by its request signatures and lets it through bot protection. [Analysis](https://www.agentic-commerce.sh/en/news/openai-chatgpt-agent-access-bot-blocking-allowlist/)
 - [Merchant Verification File (MVF)](https://github.com/fidemcheck/mvf-spec) - Draft from Fidem: a signed file at /.well-known/ names the registered company behind a shop domain, so an agent can check the merchant before paying.
+- [Openbuy](https://github.com/borjasolerme/Openbuy) - Open-source merchant SDK (MIT, TypeScript) that verifies the agent (Web Bot Auth, Visa Trusted Agent Protocol, Mastercard Agent Pay, UCP signatures), applies the merchant's limits and AP2 mandates, asks the buyer when needed and signs a receipt for each payment.
 
 ## Shopping agents and assistants
 
